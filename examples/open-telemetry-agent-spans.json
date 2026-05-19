@@ -1,0 +1,17 @@
+{
+  "trace_id": "trace_abc123",
+  "span_id": "span_tool_001",
+  "parent_span_id": "span_model_001",
+  "name": "agent.tool_call",
+  "attributes": {
+    "agent.name": "support-agent",
+    "agent.run_id": "run_2026_05_19_001",
+    "llm.provider": "openai",
+    "llm.model": "gpt-5.5",
+    "tool.name": "refund_customer",
+    "tool.approval_required": true,
+    "tool.status": "failed",
+    "error.type": "PermissionDenied",
+    "error.message": "Approval token expired"
+  }
+}

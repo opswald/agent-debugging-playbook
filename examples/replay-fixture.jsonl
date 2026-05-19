@@ -1,0 +1,5 @@
+{"type":"user_message","content":"My order arrived damaged. Please refund order ord_7182."}
+{"type":"tool_result","tool":"get_order","output":{"order_id":"ord_7182","amount_cents":12900,"status":"delivered_damaged"}}
+{"type":"approval_result","approval_id":"appr_4421","scope":"refund_customer","expires_at":"2026-05-19T14:03:00Z"}
+{"type":"clock","now":"2026-05-19T14:04:18Z"}
+{"type":"tool_result","tool":"refund_customer","error":{"type":"PermissionDenied","message":"Approval token expired"}}
